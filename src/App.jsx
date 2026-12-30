@@ -1,4 +1,6 @@
 import Nav from "./components/Nav";
+import ProjectCard from "./components/ProjectCard";
+import { projects } from "./data/projects";
 
 export default function App() {
   return (
@@ -14,6 +16,11 @@ export default function App() {
 
         <section id="projects" className="py-24">
           <h2 className="text-2xl font-semibold">Projects</h2>
+          <div className="mt-6">
+            {projects.map((project) => (
+              <ProjectCard key={project.name} project={project} />
+            ))}
+          </div>
         </section>
 
         <section id="about" className="py-24">
